@@ -61,4 +61,4 @@ After this, you need to allow these APIs to be used by your project. Still on th
 
         Need to draw a route between user location and searched place
 
-Every new kew needs about 10 minutes to start working. Any test before this will probable return a "Key is expired" error
+Every new key needs about 10 minutes to start working. Any test before this will probable return a "Key is expired" error
